@@ -3,7 +3,7 @@ package basic.q06;
 public class ShowSeasons {
 	public static void main(String[] args) {
 		int month = 8;
-		
+
 		switch (month) {
 		case 12:
 		case 1:
@@ -28,6 +28,6 @@ public class ShowSeasons {
 		default:
 			System.out.println(month + "月は存在しないです。");
 			break;
-			}
+		}
 	}
 }

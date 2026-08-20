@@ -7,5 +7,5 @@ public class SubtractLoop {
 			System.out.println(num);
 			num--;
 		}
-	}	
+	}
 }
